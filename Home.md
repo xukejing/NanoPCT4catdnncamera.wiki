@@ -18,7 +18,7 @@ cp examples/cv-env.sh /usr/bin/
 
 **第一步：编译并执行**
 
-g++ -ggdb -O3 catdnncamera.cpp -o camera pkg-config --cflags --libs /usr/local/lib/pkgconfig/opencv.pc
+g++ -ggdb -O3 catdnncamera.cpp -o camera `pkg-config --cflags --libs /usr/local/lib/pkgconfig/opencv.pc`
 
 . setqt5env
 
