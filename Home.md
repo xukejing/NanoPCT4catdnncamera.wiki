@@ -1,5 +1,7 @@
 Welcome to the NanoPCT4catdnncamera wiki!
+
 **Install OpenCV**
+
 On FriendlyDesktop's main window click on System Tools -> Terminator to open a commandline utility and run the following commands to install OpenCV 3.4:
 
 su -
